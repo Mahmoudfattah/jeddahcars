@@ -60,7 +60,7 @@ export default function AboutSection() {
             <p className="mt-6 max-w-2xl text-base leading-[1.9] text-[var(--foreground-secondary)] sm:text-lg">
               نشتري في <strong>قيّمها كار</strong> جميع أنواع السيارات التشليح
               والتالفة والمتعطلة والسكراب والمصدومة (سواء مصدومة من الأمام أو
-              الخلف أو الجانب) في جدة ومكة والطائف، بتقييم فوري وسعر كاش عادل،
+              الخلف أو الجانب) في جميع أحياء جدة، بتقييم فوري وسعر كاش عادل،
               مع سحب مجاني بالسطحة من أمام المنزل وإتمام إجراءات{" "}
               <strong>إسقاط المركبات واللوحات الفوري بجدة</strong> دون تعقيد أو
               رسوم مخفية.
@@ -102,7 +102,7 @@ export default function AboutSection() {
                     </p>
 
                     <p className="text-lg font-bold text-white sm:text-xl">
-                      نخدم جدة بكامل أحيائها ومكة والطائف
+                      نخدم جدة بكامل أحيائها
                     </p>
                   </div>
 
@@ -209,7 +209,7 @@ export default function AboutSection() {
 
                       <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-[var(--foreground-secondary)]">
                         نوفر سحب ونقل السيارة المصدومة أو التالفة بسطحة خاصة
-                        مجاناً من كافة أحياء جدة ومكة والطائف.
+                        مجاناً من كافة أحياء جدة.
                       </p>
                     </div>
                   </div>

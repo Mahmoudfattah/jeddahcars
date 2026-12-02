@@ -56,8 +56,6 @@ export default function WorkGallerySection() {
     },
     areaServed: [
       { "@type": "City", name: "جدة" },
-      { "@type": "City", name: "مكة المكرمة" },
-      { "@type": "City", name: "الطائف" },
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
