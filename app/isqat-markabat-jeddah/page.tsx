@@ -503,6 +503,14 @@ export default function IsqatMarkabatJeddahPage() {
                 تقييم سيارتك خلال 15 دقيقة
               </Link>
             </div>
+            <Link
+              href="/blog/isqat-markabat-jeddah-steps"
+              className="group mt-4 block rounded-2xl border border-white/10 bg-white/[0.03] p-5 hover:border-[#38bdf8]/50 hover:bg-[#38bdf8]/[0.06] transition-all"
+            >
+              <span className="text-sm font-bold text-[#38bdf8] group-hover:underline">
+                دليل خطوات إسقاط المركبة عبر أبشر بالتفصيل
+              </span>
+            </Link>
           </div>
         </section>
       </div>
