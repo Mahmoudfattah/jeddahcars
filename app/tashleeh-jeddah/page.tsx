@@ -301,6 +301,14 @@ export default function TashleehJeddahPage() {
                 <p className="text-sm leading-7 text-slate-300">
                   {item.description}
                 </p>
+                {idx === 1 && (
+                  <Link
+                    href="/blog/sell-scrap-car-jeddah"
+                    className="mt-4 text-sm font-semibold text-[#38bdf8] underline hover:text-sky-300"
+                  >
+                    بيع سيارتك السكراب في جدة
+                  </Link>
+                )}
               </div>
             ))}
           </div>

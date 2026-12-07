@@ -343,6 +343,21 @@ export default function QeemahCarBlogPage() {
               مقالات أخرى في مدونة قيّمها كار
             </h2>
             <Link
+              href="/blog/sell-scrap-car-jeddah"
+              className="group mb-4 block rounded-2xl border border-white/10 bg-white/[0.03] p-5 hover:border-[#38bdf8]/50 hover:bg-[#38bdf8]/[0.06] transition-all"
+            >
+              <span className="inline-block text-xs font-bold text-[#38bdf8] mb-1.5">
+                دليل بيع سيارات السكراب — جدة
+              </span>
+              <h3 className="text-base sm:text-lg font-extrabold text-white group-hover:text-[#38bdf8] transition-colors">
+                بيع سيارتك السكراب في جدة — أعلى سعر كاش وسحب مجاني
+              </h3>
+              <p className="mt-1.5 text-sm text-slate-300">
+                تعرّف على تقييم السيارة السكراب وخطوات بيعها وسحبها واستكمال
+                إجراءات الإسقاط في جدة.
+              </p>
+            </Link>
+            <Link
               href="/blog/isqat-markabat-jeddah-steps"
               className="group mb-4 block rounded-2xl border border-white/10 bg-white/[0.03] p-5 hover:border-[#38bdf8]/50 hover:bg-[#38bdf8]/[0.06] transition-all"
             >
