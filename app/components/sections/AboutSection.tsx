@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { BadgeCheck, CarFront, ShieldCheck, MapPin } from "lucide-react";
 
 const JEDDAH_NEIGHBORHOODS = [
@@ -64,6 +65,14 @@ export default function AboutSection() {
               مع سحب مجاني بالسطحة من أمام المنزل وإتمام إجراءات{" "}
               <strong>إسقاط المركبات واللوحات الفوري بجدة</strong> دون تعقيد أو
               رسوم مخفية.
+              {" "}نوفر أيضًا{" "}
+              <Link
+                href="/isqat-markabat-jeddah"
+                className="text-[var(--brand-light)] underline font-semibold"
+              >
+                اسقاط مركبات فوري بجدة
+              </Link>{" "}
+              عبر أبشر في نفس اليوم.
             </p>
 
             {/* Hyper-Local Jeddah Neighborhoods Badges */}

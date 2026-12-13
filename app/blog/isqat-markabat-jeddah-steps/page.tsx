@@ -433,6 +433,16 @@ export default function IsqatMarkabatJeddahStepsArticle() {
                 أرسل صور سيارتك وموقعها عبر واتساب على 0508374454 للاستفسار عن
                 التقييم والسحب وخطوات إسقاط المركبة داخل جدة.
               </p>
+              <p className="mt-2 text-sm leading-relaxed text-slate-300">
+                تعرف على الخدمة والتفاصيل الكاملة ل{" "}
+                <Link
+                  href="/isqat-markabat-jeddah"
+                  className="text-[#38bdf8] underline font-semibold"
+                >
+                  تسقيط اللوحات مجانًا
+                </Link>
+                .
+              </p>
               <Link
                 href="/isqat-markabat-jeddah"
                 className="mt-3 inline-block text-sm font-bold text-[#38bdf8] underline"

@@ -209,6 +209,14 @@ export default function TashleehJeddahPage() {
               المكينة أو الجيربوكس، أو محروقة، . نضمن لك
               أعلى تقييم نقدي فوري مع <strong>سطحة مجانية</strong> من أمام منزلك
               و<strong>إسقاط فوري للوحات عبر أبشر</strong>.
+              {" "}تعرف على{" "}
+              <Link
+                href="/isqat-markabat-jeddah"
+                className="text-[#38bdf8] underline font-semibold"
+              >
+                إسقاط مركبات فوري في جدة
+              </Link>{" "}
+              وخطوات إنهاء الإجراءات.
             </p>
 
             {/* Primary CTA Buttons */}
