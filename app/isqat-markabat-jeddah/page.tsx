@@ -14,14 +14,10 @@ import {
   Scale,
 } from "lucide-react";
 import Footer from "../components/layout/Footer";
+import WhatsAppLink from "../components/WhatsAppLink";
 
 const PHONE_DISPLAY = "0508374454";
 const PHONE_TEL = "+966508374454";
-const WHATSAPP_LINK =
-  "https://wa.me/966508374454?text=" +
-  encodeURIComponent(
-    "السلام عليكم، أرغب في بيع سيارتي وإتمام إجراءات إسقاط اللوحات الفوري في جدة",
-  );
 
 export const metadata: Metadata = {
   title:
@@ -247,15 +243,14 @@ export default function IsqatMarkabatJeddahPage() {
 
             {/* Primary CTA Buttons */}
             <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
-              <a
-                href={WHATSAPP_LINK}
+              <WhatsAppLink
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-2xl bg-[#22c55e] hover:bg-[#16a34a] px-8 py-4 text-base font-bold text-white shadow-[0_10px_25px_-5px_rgba(34,197,94,0.4)] transition-all hover:-translate-y-0.5"
               >
                 <MessageCircle className="w-5 h-5" />
                 <span>اطلب إسقاط اللوحات وتقييم سيارتك عبر واتساب</span>
-              </a>
+              </WhatsAppLink>
 
               <a
                 href={`tel:${PHONE_TEL}`}

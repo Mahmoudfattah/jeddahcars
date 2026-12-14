@@ -1,4 +1,5 @@
 import Link from "next/link";
+import WhatsAppLink from "../WhatsAppLink";
 import {
   Phone,
   MessageCircle,
@@ -52,11 +53,6 @@ const TRUST_GUARANTEES = [
 
 const PHONE_DISPLAY = "0508374454";
 const PHONE_TEL = "+966508374454";
-const WHATSAPP_LINK =
-  "https://wa.me/966508374454?text=" +
-  encodeURIComponent(
-    "السلام عليكم، أرغب في تقييم وبيع سيارتي المصدومة أو إسقاط لوحاتها في جدة",
-  );
 
 export default function Footer() {
   return (
@@ -116,8 +112,7 @@ export default function Footer() {
                 </div>
               </a>
 
-              <a
-                href={WHATSAPP_LINK}
+              <WhatsAppLink
                 target="_blank"
                 rel="noopener noreferrer"
                 dir="rtl"
@@ -139,7 +134,7 @@ export default function Footer() {
                     className="group-hover:-translate-x-1 transition-transform duration-300"
                   />
                 </div>
-              </a>
+              </WhatsAppLink>
             </div>
           </div>
         </div>
@@ -174,8 +169,7 @@ export default function Footer() {
                 </div>
               </a>
 
-              <a
-                href={WHATSAPP_LINK}
+              <WhatsAppLink
                 target="_blank"
                 rel="noopener noreferrer"
                 dir="ltr"
@@ -188,7 +182,7 @@ export default function Footer() {
                 <div className="w-8 h-8 rounded-full bg-[#25D366]/10 text-[#25D366] flex items-center justify-center group-hover:scale-110 transition-transform">
                   <MessageCircle size={15} />
                 </div>
-              </a>
+              </WhatsAppLink>
             </div>
           </div>
 

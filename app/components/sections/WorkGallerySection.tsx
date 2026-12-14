@@ -1,4 +1,5 @@
 import Image from "next/image";
+import WhatsAppLink from "../WhatsAppLink";
 
 const gallery = [
   {
@@ -229,8 +230,7 @@ export default function WorkGallerySection() {
             </article>
 
             {/* CONTACT CTA */}
-            <a
-              href="https://wa.me/966508374454"
+            <WhatsAppLink
               target="_blank"
               rel="noopener noreferrer"
               aria-label="تواصل معنا على واتساب لتقييم وشراء سيارتك المصدومة في جدة"
@@ -261,7 +261,7 @@ export default function WorkGallerySection() {
               <span className="text-sm font-semibold leading-6 text-[var(--cta-text)] sm:text-base md:text-lg">
                 تواصل معنا لتقييم وشراء سيارتك في جدة
               </span>
-            </a>
+            </WhatsAppLink>
           </div>
         </div>
       </div>

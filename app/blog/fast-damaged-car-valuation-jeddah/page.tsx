@@ -14,14 +14,10 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import Footer from "../../components/layout/Footer";
+import WhatsAppLink from "../../components/WhatsAppLink";
 
 const PHONE_DISPLAY = "0508374454";
 const PHONE_TEL = "+966508374454";
-const WHATSAPP_LINK =
-  "https://wa.me/966508374454?text=" +
-  encodeURIComponent(
-    "السلام عليكم، قرأت مقال تقييم السيارات المصدومة والعطلانة في جدة وأرغب في تقييم سيارتي خلال 15 دقيقة",
-  );
 
 export const metadata: Metadata = {
   title:
@@ -266,15 +262,14 @@ export default function FastValuationJeddahArticle() {
               </p>
             </div>
             <div className="flex flex-wrap gap-3 shrink-0">
-              <a
-                href={WHATSAPP_LINK}
+              <WhatsAppLink
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-emerald-600 px-6 py-3 text-sm font-bold text-white hover:bg-emerald-500 transition-colors"
               >
                 <MessageCircle className="w-4 h-4" />
                 <span>تقييم فوري واتساب</span>
-              </a>
+              </WhatsAppLink>
               <a
                 href={`tel:${PHONE_TEL}`}
                 className="inline-flex items-center gap-2 rounded-full bg-[#38bdf8] px-6 py-3 text-sm font-bold text-slate-950 hover:bg-sky-300 transition-colors"

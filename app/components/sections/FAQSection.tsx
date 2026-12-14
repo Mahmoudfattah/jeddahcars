@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ChevronDown, MessageCircle } from "lucide-react";
+import WhatsAppLink from "../WhatsAppLink";
 
 const faqs = [
   {
@@ -171,8 +172,7 @@ export default function FAQSection() {
             </p>
 
             {/* WhatsApp CTA */}
-            <a
-              href="https://wa.me/966508374454"
+            <WhatsAppLink
               target="_blank"
               rel="noopener noreferrer"
               aria-label="تواصل معنا عبر واتساب لتقييم سيارتك في جدة"
@@ -231,7 +231,7 @@ export default function FAQSection() {
               >
                 <MessageCircle size={22} strokeWidth={2.2} />
               </span>
-            </a>
+            </WhatsAppLink>
           </div>
 
           {/* FAQ Accordion */}

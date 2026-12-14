@@ -15,8 +15,9 @@ import {
   Banknote,
 } from "lucide-react";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
+import { getWhatsAppUrl } from "../../lib/whatsapp";
 
-const WHATSAPP_NUMBER = "966508374454";
 
 const SERVICES = [
   {
@@ -34,6 +35,7 @@ const SERVICES = [
 ];
 
 export default function HeroSection() {
+  const pathname = usePathname();
   const [carModel, setCarModel] = useState("");
   const [serviceType, setServiceType] = useState(SERVICES[0].value);
   const [phone, setPhone] = useState("");
@@ -58,14 +60,8 @@ export default function HeroSection() {
       );
     }
 
-    const msg =
-      `السلام عليكم، أرغب في خدمة (${serviceType}) في جدة:\n` +
-      `- نوع السيارة والموديل: ${carModel}\n` +
-      `- رقم الجوال: ${phone}\n` +
-      `- الإقرار النظامي: الاستمارة سارية أو منتهية لإتمام الإجراء النظامي عبر أبشر.`;
-
     window.open(
-      `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,
+      getWhatsAppUrl(pathname),
       "_blank",
       "noopener,noreferrer",
     );

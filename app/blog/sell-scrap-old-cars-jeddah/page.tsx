@@ -13,15 +13,11 @@ import {
   FileCheck2,
 } from "lucide-react";
 import Footer from "../../components/layout/Footer";
+import WhatsAppLink from "../../components/WhatsAppLink";
 
 
 const PHONE_DISPLAY = "0508374454";
 const PHONE_TEL = "+966508374454";
-const WHATSAPP_LINK =
-  "https://wa.me/966508374454?text=" +
-  encodeURIComponent(
-    "السلام عليكم، قرأت دليل بيع السيارات السكراب والقديمة في جدة وأرغب في بيع سيارتي وإسقاط لوحاتها",
-  );
 
 export const metadata: Metadata = {
   title:
@@ -278,15 +274,14 @@ export default function SellScrapOldCarsJeddahArticle() {
                 <Phone className="w-4 h-4" />
                 <span dir="ltr">{PHONE_DISPLAY}</span>
               </a>
-              <a
-                href={WHATSAPP_LINK}
+              <WhatsAppLink
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-emerald-600 px-6 py-3 text-sm font-bold text-white hover:bg-emerald-500 transition-colors"
               >
                 <MessageCircle className="w-4 h-4" />
                 <span>تواصل عبر واتساب</span>
-              </a>
+              </WhatsAppLink>
             </div>
           </div>
 

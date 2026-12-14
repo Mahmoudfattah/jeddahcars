@@ -77,5 +77,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/tashleeh-alkhamrah-jeddah`,
+      lastModified: new Date("2026-12-14"),
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      url: `${baseUrl}/blog/makbas-industrial-city-jeddah`,
+      lastModified: new Date("2026-12-14"),
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }

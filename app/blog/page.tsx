@@ -15,14 +15,10 @@ import {
   HelpCircle,
 } from "lucide-react";
 import Footer from "../components/layout/Footer";
+import WhatsAppLink from "../components/WhatsAppLink";
 
 const PHONE_DISPLAY = "0508374454";
 const PHONE_TEL = "+966508374454";
-const WHATSAPP_LINK =
-  "https://wa.me/966508374454?text=" +
-  encodeURIComponent(
-    "السلام عليكم، قرأت مقال شروط إسقاط المركبات عبر أبشر في مدونة قيّمها كار وأرغب في بيع سيارتي وإسقاط لوحاتها بجدة",
-  );
 
 export const metadata: Metadata = {
   title: "طريقة إسقاط المركبات التالفة عبر أبشر في جدة وبيعها كاش | 0508374454",
@@ -318,15 +314,14 @@ export default function QeemahCarBlogPage() {
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto shrink-0">
-                <a
-                  href={WHATSAPP_LINK}
+                <WhatsAppLink
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl bg-[#22c55e] hover:bg-[#16a34a] px-6 py-3.5 text-sm font-bold text-white transition-all"
                 >
                   <MessageCircle className="w-4 h-4" />
                   <span>تواصل واتساب الآن</span>
-                </a>
+                </WhatsAppLink>
                 <a
                   href={`tel:${PHONE_TEL}`}
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl border border-white/15 bg-white/5 hover:bg-white/10 px-6 py-3.5 text-sm font-bold text-white transition-all"
@@ -342,6 +337,36 @@ export default function QeemahCarBlogPage() {
             <h2 className="text-lg sm:text-xl font-extrabold text-white mb-4!">
               مقالات أخرى في مدونة قيّمها كار
             </h2>
+            <Link
+              href="/blog/makbas-industrial-city-jeddah"
+              className="group mb-4 block rounded-2xl border border-white/10 bg-white/[0.03] p-5 hover:border-[#38bdf8]/50 hover:bg-[#38bdf8]/[0.06] transition-all"
+            >
+              <span className="inline-block text-xs font-bold text-[#38bdf8] mb-1.5">
+                سيارات المكبس — المدينة الصناعية الثالثة
+              </span>
+              <h3 className="text-base sm:text-lg font-extrabold text-white group-hover:text-[#38bdf8] transition-colors">
+                شراء سيارات مكبس وتشليح في المدينة الصناعية الثالثة بجدة
+              </h3>
+              <p className="mt-1.5 text-sm text-slate-300">
+                شرح التثمين والسحب والدفع والإسقاط للسيارات المكبس في المدينة
+                الصناعية الثالثة وما حولها.
+              </p>
+            </Link>
+            <Link
+              href="/blog/tashleeh-alkhamrah-jeddah"
+              className="group mb-4 block rounded-2xl border border-white/10 bg-white/[0.03] p-5 hover:border-[#38bdf8]/50 hover:bg-[#38bdf8]/[0.06] transition-all"
+            >
+              <span className="inline-block text-xs font-bold text-[#38bdf8] mb-1.5">
+                تشليح الخمرة — جنوب جدة
+              </span>
+              <h3 className="text-base sm:text-lg font-extrabold text-white group-hover:text-[#38bdf8] transition-colors">
+                تشليح الخمرة جنوب جدة — نشتري سيارتك التالفة والمصدومة كاش
+              </h3>
+              <p className="mt-1.5 text-sm text-slate-300">
+                تعرف على التثمين والسحب والدفع وإجراءات الإسقاط للسيارات في
+                الخمرة وجنوب جدة.
+              </p>
+            </Link>
             <Link
               href="/blog/sell-scrap-car-jeddah"
               className="group mb-4 block rounded-2xl border border-white/10 bg-white/[0.03] p-5 hover:border-[#38bdf8]/50 hover:bg-[#38bdf8]/[0.06] transition-all"

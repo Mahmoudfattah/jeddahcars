@@ -1,4 +1,5 @@
 import { MessageCircle, BadgeCheck, Truck, ArrowLeft } from "lucide-react";
+import WhatsAppLink from "../WhatsAppLink";
 
 const steps = [
   {
@@ -85,8 +86,7 @@ export default function HowItWorksSection() {
 
         {/* CTA */}
         <div className="mt-14 flex justify-center">
-          <a
-            href="https://wa.me/966508374454"
+          <WhatsAppLink
             target="_blank"
             rel="noopener noreferrer"
             aria-label="ابدأ الآن على واتساب لتقييم سيارتك في جدة"
@@ -99,7 +99,7 @@ export default function HowItWorksSection() {
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#25D366] text-white">
               <ArrowLeft size={18} />
             </span>
-          </a>
+          </WhatsAppLink>
         </div>
       </div>
     </section>

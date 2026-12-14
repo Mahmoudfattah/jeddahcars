@@ -13,14 +13,10 @@ import {
   HelpCircle,
 } from "lucide-react";
 import Footer from "../components/layout/Footer";
+import WhatsAppLink from "../components/WhatsAppLink";
 
 const PHONE_DISPLAY = "0508374454";
 const PHONE_TEL = "+966508374454";
-const WHATSAPP_LINK =
-  "https://wa.me/966508374454?text=" +
-  encodeURIComponent(
-    "السلام عليكم، أرغب في تقييم وبيع سيارتي التشليح أو المصدومة في جدة",
-  );
 
 export const metadata: Metadata = {
   title:
@@ -221,15 +217,14 @@ export default function TashleehJeddahPage() {
 
             {/* Primary CTA Buttons */}
             <div className="mt-7 flex flex-col items-stretch gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
-              <a
-                href={WHATSAPP_LINK}
+              <WhatsAppLink
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex w-full items-center justify-center gap-3 rounded-2xl bg-[#22c55e] px-6 py-4 text-center text-sm font-bold leading-relaxed text-white shadow-[0_10px_25px_-5px_rgba(34,197,94,0.3)] transition-all hover:-translate-y-0.5 hover:bg-[#16a34a] sm:w-auto sm:px-7 sm:text-base"
               >
                 <MessageCircle className="h-5 w-5 shrink-0" />
                 <span>أرسل صور سيارتك المصدومة أو التشليح واتساب</span>
-              </a>
+              </WhatsAppLink>
 
               <a
                 href={`tel:${PHONE_TEL}`}
@@ -311,12 +306,20 @@ export default function TashleehJeddahPage() {
                   {item.description}
                 </p>
                 {idx === 1 && (
-                  <Link
-                    href="/blog/sell-scrap-car-jeddah"
-                    className="mt-4 text-sm font-semibold text-[#38bdf8] underline hover:text-sky-300"
-                  >
-                    بيع سيارتك السكراب في جدة
-                  </Link>
+                  <div className="mt-4 flex flex-col gap-2">
+                    <Link
+                      href="/blog/sell-scrap-car-jeddah"
+                      className="text-sm font-semibold text-[#38bdf8] underline hover:text-sky-300"
+                    >
+                      بيع سيارتك السكراب في جدة
+                    </Link>
+                    <Link
+                      href="/blog/tashleeh-alkhamrah-jeddah"
+                      className="text-sm font-semibold text-[#38bdf8] underline hover:text-sky-300"
+                    >
+                      تشليح الخمرة جنوب جدة
+                    </Link>
+                  </div>
                 )}
               </div>
             ))}
