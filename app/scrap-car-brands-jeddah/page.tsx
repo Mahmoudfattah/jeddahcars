@@ -277,7 +277,7 @@ export default function ScrapCarBrandsJeddahPage() {
                   href="/isqat-markabat-jeddah"
                   className="rounded-xl bg-[#38bdf8]/15 border border-[#38bdf8]/40 px-4 py-2 text-xs sm:text-sm font-bold text-[#38bdf8] hover:bg-[#38bdf8] hover:text-slate-950 transition-all"
                 >
-                  إسقاط مركبات فوري بجدة
+                  شراء سيارات مع إسقاط فوري بجدة
                 </Link>
                 <Link
                   href="/tashleeh-jeddah"

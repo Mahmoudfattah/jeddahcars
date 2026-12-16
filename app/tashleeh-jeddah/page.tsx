@@ -230,7 +230,7 @@ export default function TashleehJeddahPage() {
                 href="/isqat-markabat-jeddah"
                 className="text-[#38bdf8] underline font-semibold"
               >
-                إسقاط مركبات فوري في جدة
+                شراء سيارات مع إسقاط فوري بجدة
               </Link>{" "}
               وخطوات إنهاء الإجراءات.
             </p>
@@ -401,14 +401,14 @@ export default function TashleehJeddahPage() {
 
             <div className="mt-8 flex flex-col items-start justify-between gap-5 border-t border-white/10 pt-6 sm:mt-9 sm:flex-row sm:items-center sm:gap-4 sm:pt-7">
               <span className="text-sm leading-7 text-slate-300">
-                هل ترغب في الاطلاع على تفاصيل خدمة إسقاط اللوحات الفوري؟
+                هل ترغب في الاطلاع على تفاصيل شراء السيارة وإسقاط اللوحات؟
               </span>
               <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
                 <Link
                   href="/isqat-markabat-jeddah"
                   className="inline-flex items-center justify-center rounded-xl border border-[#38bdf8]/40 bg-[#38bdf8]/15 px-5 py-3 text-center text-sm font-bold text-[#38bdf8] transition-all hover:bg-[#38bdf8] hover:text-slate-950"
                 >
-                  صفحة إسقاط المركبات الفوري بجدة
+                  صفحة شراء السيارات مع إسقاط فوري بجدة
                 </Link>
                 <Link
                   href="/"

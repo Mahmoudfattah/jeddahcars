@@ -53,7 +53,7 @@ export default function AboutSection() {
             >
               شريكك الموثوق لشراء السيارات التالفة{" "}
               <span className="text-[var(--brand-light)]">
-                والمصدومة وإسقاط اللوحات في جدة
+                والمصدومة مع إسقاط اللوحات في جدة
               </span>
             </h2>
 
@@ -63,14 +63,14 @@ export default function AboutSection() {
               والتالفة والمتعطلة والسكراب والمصدومة (سواء مصدومة من الأمام أو
               الخلف أو الجانب) في جميع أحياء جدة، بتقييم فوري وسعر كاش عادل،
               مع سحب مجاني بالسطحة من أمام المنزل وإتمام إجراءات{" "}
-              <strong>إسقاط المركبات واللوحات الفوري بجدة</strong> دون تعقيد أو
+              <strong>شراء مع إسقاط المركبات واللوحات في جدة</strong> دون تعقيد أو
               رسوم مخفية.
               {" "}نوفر أيضًا{" "}
               <Link
                 href="/isqat-markabat-jeddah"
                 className="text-[var(--brand-light)] underline font-semibold"
               >
-                اسقاط مركبات فوري بجدة
+                شراء سيارات مع إسقاط فوري بجدة
               </Link>{" "}
               عبر أبشر في نفس اليوم.
             </p>
@@ -191,12 +191,12 @@ export default function AboutSection() {
                       </div>
 
                       <h4 className="text-base font-bold text-[var(--foreground)]">
-                        إسقاط مركبات ولوحات فوري بجدة
+                        شراء سيارات مع إسقاط مركبات ولوحات بجدة
                       </h4>
 
                       <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-[var(--foreground-secondary)]">
-                        نتم كافة الإجراءات النظامية لنقل الملكية أو إسقاط
-                        اللوحات الفوري بجدة دون تعقيد أو رسوم مخفية.
+                        نتم الشراء والإجراءات النظامية لنقل الملكية وإسقاط
+                        اللوحات في جدة دون تعقيد أو رسوم مخفية.
                       </p>
                     </div>
                   </div>

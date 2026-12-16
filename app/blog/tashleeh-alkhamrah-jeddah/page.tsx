@@ -245,7 +245,7 @@ export default function TashleehAlKhamrahJeddahArticle() {
                     href="/isqat-markabat-jeddah"
                     className="text-[#38bdf8] underline font-semibold"
                   >
-                    اسقاط مركبات فوري بجدة
+                    شراء سيارات مع إسقاط فوري بجدة
                   </Link>{" "}
                   لمعرفة الخطوات.
                 </li>

@@ -178,7 +178,7 @@ export default function QeemahCarBlogPage() {
 
             <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-300">
               يبحث المئات من ملاك السيارات في <strong>جدة</strong> يومياً عن{" "}
-              <strong>طريقة إسقاط مركبات فوري بجدة</strong> عند الرغبة في بيع
+              <strong>شراء السيارة مع إسقاط فوري في جدة</strong> عند الرغبة في بيع
               سيارة مصدومة أو تالفة أو متعطلة تشليح دون الدخول في إجراءات معقدة
               أو رسوم إضافية. في هذا المقال الإرشادي من{" "}
               <strong>قيّمها كار</strong> نشرح لك بالتفصيل خطوات وشروط البيع
@@ -273,7 +273,7 @@ export default function QeemahCarBlogPage() {
                   href="/isqat-markabat-jeddah"
                   className="rounded-xl bg-white/5 hover:bg-[#38bdf8]/15 border border-white/10 hover:border-[#38bdf8]/40 px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-200 hover:text-[#38bdf8] transition-all"
                 >
-                  خدمة إسقاط مركبات ولوحات فوري بجدة
+                  شراء سيارات مع إسقاط مركبات ولوحات فوري بجدة
                 </Link>
                 <Link
                   href="/tashleeh-jeddah"
@@ -390,7 +390,7 @@ export default function QeemahCarBlogPage() {
                 دليل إسقاط المركبات — جدة
               </span>
               <h3 className="text-base sm:text-lg font-extrabold text-white group-hover:text-[#38bdf8] transition-colors">
-                خطوات إسقاط المركبات الفوري في جدة عبر أبشر
+                شراء سيارتك أولاً ثم إسقاطها عبر أبشر في جدة
               </h3>
               <p className="mt-1.5 text-sm text-slate-300">
                 دليل عملي للشروط والمستندات وخطوات إسقاط المركبة ولوحاتها عبر
