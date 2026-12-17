@@ -13,7 +13,7 @@ import {
 const quickLinks = [
   { label: "من نحن", href: "/#about" },
   { label: "الأسئلة الشائعة", href: "/#faq" },
-  { label: "شراء سيارات مع إسقاط فوري بجدة", href: "/isqat-markabat-jeddah" },
+  { label: "شراء مع إسقاط", href: "/isqat-markabat-jeddah" },
   { label: "شراء سيارات تشليح ومصدومة بجدة", href: "/tashleeh-jeddah" },
   { label: "شراء سيارات متعطلة وأعطال المحركات", href: "/damaged-cars-jeddah" },
   { label: "تقييم وتثمين السيارات المصدومة", href: "/car-valuation-jeddah" },

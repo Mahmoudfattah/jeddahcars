@@ -9,7 +9,7 @@ import { Menu, X } from "lucide-react";
 const NAV_LINKS = [
   { label: "من نحن", href: "#about" },
   { label: "كيف تعمل الخدمة", href: "#how-it-works" },
-  { label: "إسقاط المركبات", href: "/isqat-markabat-jeddah" },
+  { label: "شراء مع إسقاط", href: "/isqat-markabat-jeddah" },
   { label: "المدونة", href: "/blog" },
   { label: "الأسئلة الشائعة", href: "#faq" },
 ];
