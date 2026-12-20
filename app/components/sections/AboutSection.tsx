@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { BadgeCheck, CarFront, ShieldCheck, MapPin } from "lucide-react";
 
@@ -72,7 +73,21 @@ export default function AboutSection() {
               >
                 شراء سيارات مع إسقاط فوري بجدة
               </Link>{" "}
-              عبر أبشر في نفس اليوم.
+              عبر أبشر في نفس اليوم. ونغطي أيضًا{" "}
+              <Link
+                href="/blog/tashleeh-alkhamrah-jeddah"
+                className="text-[var(--brand-light)] underline font-semibold"
+              >
+                تشليح الخمرة جنوب جدة
+              </Link>
+              ، مع{" "}
+              <Link
+                href="/blog/makbas-industrial-city-jeddah"
+                className="text-[var(--brand-light)] underline font-semibold"
+              >
+                شراء سيارات مكبس في المدينة الصناعية الثالثة
+              </Link>
+              .
             </p>
 
             {/* Hyper-Local Jeddah Neighborhoods Badges */}
@@ -90,10 +105,11 @@ export default function AboutSection() {
             {/* Image */}
             <div className="mt-8 relative w-full overflow-hidden rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] shadow-2xl">
               <div className="relative aspect-[16/10] w-full overflow-hidden">
-                <img
+                <Image
                   src="/aboutImage.webp"
                   alt="شراء السيارات المتعطلة والتالفة والتشليح وإسقاط اللوحات الفوري في جدة — قيّمها كار"
-                  loading="lazy"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                   className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                 />
 

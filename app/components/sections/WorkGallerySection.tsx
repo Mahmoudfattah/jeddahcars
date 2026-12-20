@@ -114,7 +114,7 @@ export default function WorkGallerySection() {
                 src={gallery[0].src}
                 alt={gallery[0].alt}
                 fill
-                priority
+                loading="lazy"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
                 sizes="(max-width: 1024px) 100vw, 65vw"
               />
@@ -146,6 +146,7 @@ export default function WorkGallerySection() {
                   src={gallery[1].src}
                   alt={gallery[1].alt}
                   fill
+                  loading="lazy"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, 33vw"
                 />
@@ -167,6 +168,7 @@ export default function WorkGallerySection() {
                   src={gallery[2].src}
                   alt={gallery[2].alt}
                   fill
+                  loading="lazy"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, 33vw"
                 />
@@ -192,6 +194,7 @@ export default function WorkGallerySection() {
                 src={gallery[3].src}
                 alt={gallery[3].alt}
                 fill
+                loading="lazy"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
                 sizes="(max-width: 1024px) 100vw, 35vw"
               />
@@ -213,6 +216,7 @@ export default function WorkGallerySection() {
                 src={gallery[4].src}
                 alt={gallery[4].alt}
                 fill
+                loading="lazy"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
                 sizes="(max-width: 1024px) 100vw, 35vw"
               />

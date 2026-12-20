@@ -322,6 +322,23 @@ export default function DamagedCarsJeddahPage() {
                 </span>
               ))}
             </div>
+            <p className="mt-5 text-sm leading-relaxed text-slate-300">
+              ونخدم أيضًا{" "}
+              <Link
+                href="/blog/tashleeh-alkhamrah-jeddah"
+                className="font-semibold text-[#38bdf8] underline transition-colors hover:text-white"
+              >
+                تشليح الخمرة جنوب جدة
+              </Link>
+              ، ونقدم{" "}
+              <Link
+                href="/blog/makbas-industrial-city-jeddah"
+                className="font-semibold text-[#38bdf8] underline transition-colors hover:text-white"
+              >
+                شراء سيارات مكبس في المدينة الصناعية الثالثة
+              </Link>
+              .
+            </p>
           </div>
         </section>
 

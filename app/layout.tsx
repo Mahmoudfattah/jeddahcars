@@ -11,6 +11,7 @@ const ibmPlexArabic = IBM_Plex_Sans_Arabic({
   weight: ["400", "500", "600", "700"],
   variable: "--font-arabic",
   display: "swap",
+  preload: true,
 });
 
 export const metadata: Metadata = {
@@ -128,7 +129,7 @@ export default function RootLayout({
             {/* Google Analytics 4 (GA4) + Automatic WhatsApp & Phone Call Click Tracking */}
             <Script
               src="https://www.googletagmanager.com/gtag/js?id=G-BQGX3H4W5G"
-              strategy="afterInteractive"
+              strategy="lazyOnload"
             />
             <Script id="google-analytics" strategy="afterInteractive">
               {`

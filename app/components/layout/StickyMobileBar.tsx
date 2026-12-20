@@ -9,25 +9,6 @@ const PHONE_TEL = "tel:+966508374454";
 export default function StickyMobileBar() {
   const pathname = usePathname();
   const whatsappUrl = getWhatsAppUrl(pathname);
-  const trackEvent = (
-    eventName: "phone_call_click" | "whatsapp_click",
-    label: string,
-  ) => {
-    if (
-      typeof window !== "undefined" &&
-      typeof (window as unknown as { gtag?: (...args: unknown[]) => void })
-        .gtag === "function"
-    ) {
-      (window as unknown as { gtag: (...args: unknown[]) => void }).gtag(
-        "event",
-        eventName,
-        {
-          event_category: "conversion",
-          event_label: label,
-        },
-      );
-    }
-  };
 
   return (
     <div
@@ -38,7 +19,6 @@ export default function StickyMobileBar() {
         {/* زر الاتصال */}
         <a
           href={PHONE_TEL}
-          onClick={() => trackEvent("phone_call_click", "sticky_mobile_bar")}
           className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-[#38bdf8]/30 bg-[#38bdf8]/15 active:scale-[0.98] py-3 px-3 text-xs sm:text-sm font-bold text-[#38bdf8] transition-all"
         >
           <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#38bdf8] text-[#090e17]">
@@ -52,7 +32,6 @@ export default function StickyMobileBar() {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => trackEvent("whatsapp_click", "sticky_mobile_bar")}
           className="relative flex flex-[1.2] items-center justify-center gap-2 rounded-xl bg-gradient-to-l from-emerald-500 to-emerald-400 active:scale-[0.98] py-4 px-3 text-xs sm:text-sm font-extrabold text-[#062012] shadow-[0_8px_20px_-4px_rgba(34,197,94,0.45)] transition-all"
         >
           {/* نقطة نبض حية */}

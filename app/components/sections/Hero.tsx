@@ -297,6 +297,7 @@ export default function HeroSection() {
                 alt="سيارة سيدان مصدومة ومتضررة في جدة جاهزة للتقييم والبيع وإسقاط اللوحات"
                 width={900}
                 height={650}
+                preload
                 quality={75}
                 sizes="(max-width: 640px) 380px, (max-width: 1024px) 512px, 576px"
                 className="h-auto w-full object-contain"
