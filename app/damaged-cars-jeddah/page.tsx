@@ -337,6 +337,13 @@ export default function DamagedCarsJeddahPage() {
               >
                 شراء سيارات مكبس في المدينة الصناعية الثالثة
               </Link>
+              . واطلع على{" "}
+              <Link
+                href="/blog/isqat-markabat-jeddah-steps"
+                className="font-semibold text-[#38bdf8] underline transition-colors hover:text-white"
+              >
+                خطوات شراء السيارة وإسقاطها عبر أبشر
+              </Link>
               .
             </p>
           </div>
