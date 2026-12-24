@@ -182,6 +182,14 @@ export default function TashleehAlKhamrahJeddahArticle() {
             ونرتب تقييمها والسحب والدفع والإسقاط من مكانها مباشرة. يمكنك إرسال
             صور الحالة عبر الواتساب للحصول على عرض واضح، من غير الدخول في
             تنقلات طويلة أو بحث منفرد داخل التشاليح.
+            {" "}لمزيد من الخيارات، يمكنك الاطلاع على{" "}
+            <Link
+              href="/blog/tashleeh-south-jeddah"
+              className="text-[#38bdf8] underline font-semibold"
+            >
+              تشليح جنوب جدة
+            </Link>
+            .
           </p>
 
           <div className="mt-8 space-y-8">

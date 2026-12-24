@@ -232,7 +232,14 @@ export default function TashleehJeddahPage() {
               >
                 شراء سيارات مع إسقاط فوري بجدة
               </Link>{" "}
-              وخطوات إنهاء الإجراءات.
+              وخطوات إنهاء الإجراءات، أو{" "}
+              <Link
+                href="/blog/tashleeh-south-jeddah"
+                className="text-[#38bdf8] underline font-semibold"
+              >
+                تشليح جنوب جدة
+              </Link>
+              {" "}لمعرفة مناطق الجنوب وخدمات السحب والشراء فيها.
             </p>
 
             {/* Primary CTA Buttons */}
