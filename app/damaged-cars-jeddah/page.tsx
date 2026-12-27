@@ -348,6 +348,13 @@ export default function DamagedCarsJeddahPage() {
               >
                 خطوات شراء السيارة وإسقاطها عبر أبشر
               </Link>
+              {" "}، ويمكنك مراجعة{" "}
+              <Link
+                href="/blog/car-valuation-guide-jeddah"
+                className="font-semibold text-[#38bdf8] underline transition-colors hover:text-white"
+              >
+                طريقة تقييم سيارتك المصدومة
+              </Link>
               .
             </p>
           </div>
