@@ -239,7 +239,14 @@ export default function TashleehJeddahPage() {
               >
                 تشليح جنوب جدة
               </Link>
-              {" "}لمعرفة مناطق الجنوب وخدمات السحب والشراء فيها.
+              {" "}لمعرفة مناطق الجنوب وخدمات السحب والشراء فيها، أو{" "}
+              <Link
+                href="/blog/tashleeh-almahjar-jeddah"
+                className="text-[#38bdf8] underline font-semibold"
+              >
+                تشليح المحجر وحي الجامعة
+              </Link>
+              .
             </p>
 
             {/* Primary CTA Buttons */}

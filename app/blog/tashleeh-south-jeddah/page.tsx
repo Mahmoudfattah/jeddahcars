@@ -269,7 +269,14 @@ export default function TashleehSouthJeddahArticle() {
                 >
                   تشليح الخمرة جنوب جدة
                 </Link>{" "}
-                لمعرفة تفاصيل خدمة المناطق القريبة.
+                لمعرفة تفاصيل خدمة المناطق القريبة، أو{" "}
+                <Link
+                  href="/blog/tashleeh-almahjar-jeddah"
+                  className="text-[#38bdf8] underline font-semibold"
+                >
+                  تشليح المحجر وحي الجامعة
+                </Link>
+                .
               </p>
             </section>
 

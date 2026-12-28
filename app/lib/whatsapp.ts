@@ -21,6 +21,8 @@ export function getWhatsAppSourceLabel(pathname: string): string {
     return "تشليح الخمرة";
   if (pathname.includes("makbas-industrial-city-jeddah"))
     return "مقال سيارات المكبس";
+  if (pathname.includes("tashleeh-almahjar-jeddah"))
+    return "تشليح المحجر والجامعة";
   if (pathname.startsWith("/blog/")) return "مقال في المدونة";
   return "قيّمها كار";
 }

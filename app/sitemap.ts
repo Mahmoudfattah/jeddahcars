@@ -101,5 +101,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/tashleeh-almahjar-jeddah`,
+      lastModified: new Date("2026-12-28"),
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }
