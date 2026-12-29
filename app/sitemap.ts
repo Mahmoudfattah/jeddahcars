@@ -107,5 +107,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/sell-damaged-car-steps-jeddah`,
+      lastModified: new Date("2026-12-29"),
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }

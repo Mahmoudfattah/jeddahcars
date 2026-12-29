@@ -355,6 +355,13 @@ export default function DamagedCarsJeddahPage() {
               >
                 طريقة تقييم سيارتك المصدومة
               </Link>
+              {" "}أو تعرف على{" "}
+              <Link
+                href="/blog/sell-damaged-car-steps-jeddah"
+                className="font-semibold text-[#38bdf8] underline transition-colors hover:text-white"
+              >
+                بيع سيارة مصدومة خطوة بخطوة
+              </Link>
               .
             </p>
           </div>

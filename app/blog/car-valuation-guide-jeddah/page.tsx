@@ -284,6 +284,13 @@ export default function CarValuationGuideJeddahArticle() {
                 >
                   شراء سيارات متعطلة
                 </Link>
+                {" "}أو اطّلع على{" "}
+                <Link
+                  href="/blog/sell-damaged-car-steps-jeddah"
+                  className="text-[#38bdf8] underline font-semibold"
+                >
+                  بيع سيارة مصدومة خطوة بخطوة
+                </Link>
                 .
               </p>
             </section>
