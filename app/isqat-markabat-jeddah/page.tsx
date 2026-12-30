@@ -258,6 +258,14 @@ export default function IsqatMarkabatJeddahPage() {
               أبشر</strong> عند إتمام الشراء (سواء كانت الاستمارة سارية أو منتهية).
               ملحوظة: لا نقدم خدمة إسقاط منفصلة — الإسقاط يتم عند شراء السيارة منك،
               فتخرج من عندنا بالكاش ولوحاتك مسقطة نظاميًا.
+              {" "}لمزيد عن الحالات المنتهية، راجع{" "}
+              <Link
+                href="/blog/sell-car-expired-registration-jeddah"
+                className="font-semibold text-[#38bdf8] underline"
+              >
+                بيع سيارة منتهية الاستمارة
+              </Link>
+              .
             </p>
 
             {/* Primary CTA Buttons */}

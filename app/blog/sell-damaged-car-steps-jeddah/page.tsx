@@ -295,6 +295,13 @@ export default function SellDamagedCarStepsJeddahArticle() {
                 >
                   شراء سيارات متعطلة ومصدومة في جدة
                 </Link>
+                {" "}، وأيضًا{" "}
+                <Link
+                  href="/blog/sell-car-expired-registration-jeddah"
+                  className="text-[#38bdf8] underline font-semibold"
+                >
+                  بيع سيارة منتهية الاستمارة
+                </Link>
                 .
               </p>
             </section>
